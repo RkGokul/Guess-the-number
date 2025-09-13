@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUESS THE NUMBER</title>
+    <link rel="stylesheet" href="a.css">
+    
+</head>
+<body  >
+    <center>
+        <div id="class">
+        <h1>GUESS THE NUMBER </h1>
+        <input id="guessnumber">
+        <button onclick="check()">check</button>
+        
+        <P id="result" style="">you are worng/right</P>
+        <P id="score">score:10</P>
+        </div>
+        <script>
+            var guessnumber=document.getElementById("guessnumber")
+            var result=document.getElementById("result")
+            var randomNumber=Math.floor(Math.random()*5)+1
+            var score =document.getElementById("score")
+            var totelscore=10
+            function check()
+            {
+            var enterednumber=guessnumber.value
+            if(randomNumber==enterednumber){
+                console.log("you are right")
+                result.textContent="Right"
+                alert("YOU WON A GIFT")
+                window.location='https://azure-kerianne-44.tiiny.site/'
+                
+            
+            }else{
+                totelscore=totelscore-1
+                score.textContent="score:"+totelscore
+                result.textContent="Worng"
+                
+            }
+            }
+        </script>
+    </center>
+</body >
+        
+

@@ -1,0 +1,20 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100lvh;
+    text-align: center;
+    background-image: linear-gradient(to bottom right, red, yellow);
+}
+
+#class{
+    background :rgba(234, 229, 229, 0.056);
+    height: 300px;
+    width: 350px;
+    padding:30px;
+    border-radius: 25px;
+    box-shadow: 10px,20px,5px rgba(26, 25, 25, 0.478);
+    align-items: center;
+    text-align:center;
+    border: 2px solid rgb(0, 0, 0);
+}
